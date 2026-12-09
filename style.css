@@ -1,0 +1,8 @@
+/*the loop owns this transform nothing in here may touch it */
+.cta {
+transform:
+translate3d(var(-x), var(-y), 0)
+rotate(var(-rot));
+}
+a finger is never chased html:not(.can-chase).dock
+{height: var(-cta-h)}
